@@ -3,16 +3,11 @@
 Sistema de control de asistencia y registro de eventos (NiceGUI + SQLModel + PostgreSQL).
 
 ## Contexto del proyecto
-Proyecto de la materia **Taller de Programación** (Ingeniería de Sistemas).
-El código base fue proporcionado por el docente; el grupo Trabajó sobre una
-copia propia. Mis aportes incluyen:
+Trabajo individual de la materia **Taller de Programación** (Ingeniería de Sistemas).
+El código base fue proporcionado por el docente. Mi aporte fue:
 
-- Funcionalidades adicionales sobre el código base.
-- Pruebas automatizadas.
+- Corrección de un error en las dependencias/paquetes del proyecto.
 - **Despliegue en Render.com** (aplicación funcionando en la nube).
-- Alternativa de base de datos: el README original usa Supabase; evalué
-  montar un VPS propio con PostgreSQL gestionado por mí para producción.
-
 ## Base de datos (Supabase)
 1. `cp .env.example .env` y pega tu `DATABASE_URL` (Dashboard > Connect > Session pooler).
 2. Las tablas se crean solas al arrancar. Luego, en el SQL Editor de Supabase, activa RLS:
